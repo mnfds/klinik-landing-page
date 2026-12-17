@@ -12,6 +12,7 @@ use App\Livewire\Landing\Testimonials\Index as TestimonialsIndex;
 use App\Livewire\Landing\Testimonials\Detail as TestimonialsDetail;
 use App\Livewire\Landing\Promos\Index as PromosIndex;
 use App\Livewire\Landing\Reservasi\Create as ReservasiIndex;
+use App\Livewire\Landing\Links\Index as LinksIndex;
 
 use App\Livewire\Admin\Services\Index as ServicesAdminIndex;
 use App\Livewire\Admin\Products\Index as ProductsAdminIndex;
@@ -21,6 +22,7 @@ use App\Livewire\Admin\Testimonials\Index as TestimonialsAdminIndex;
 use App\Livewire\Admin\BannerHome\Index as BannerHomeIndex;
 use App\Livewire\Admin\BannerPage\Index as BannerPageIndex;
 use App\Livewire\Admin\Brosur\Index as BrosurIndex;
+use App\Livewire\Admin\Links\Index as LinksAdminIndex;
 
 Route::middleware('visitor')->group(function () {
         // Route::view('/', 'welcome');
@@ -46,6 +48,9 @@ Route::middleware('visitor')->group(function () {
         // ===== RESERVATION GUEST ROUTE =====
         Route::get('/reservation', ReservasiIndex::class)->name('reservasi.create');
 
+        // ===== RESERVATION LINKS CONTACTS ROUTE =====
+        Route::view('/contact', 'kontak')->name('links');
+
         // ===== E-BROCHURE GUEST ROUTE =====
         Route::get('/e-brosur', function () {
         $brosur = \App\Models\Brosurs::where('is_active', true)->firstOrFail();
@@ -66,6 +71,7 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
         Route::get('/banner-home', BannerHomeIndex::class)->name('banner-home.index');
         Route::get('/banner-page', BannerPageIndex::class)->name('banner-page.index');
         Route::get('/brosur', BrosurIndex::class)->name('brosur.index');
+        Route::get('/link', LinksAdminIndex::class)->name('links.index');
 });
 
 Route::view('profile', 'profile')->middleware(['auth'])->name('profile');

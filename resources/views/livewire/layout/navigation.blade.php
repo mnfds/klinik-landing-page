@@ -57,6 +57,9 @@ new class extends Component
                     <x-nav-link :href="route('admin.brosur.index')" :active="request()->routeIs('admin.brosur.index')" wire:navigate>
                         {{ __('Brosur') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('admin.links.index')" :active="request()->routeIs('admin.links.index')" wire:navigate>
+                        {{ __('Link Kontak') }}
+                    </x-nav-link>
                 </div>
             </div>
 
