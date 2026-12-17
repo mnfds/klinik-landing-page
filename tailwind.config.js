@@ -8,15 +8,29 @@ export default {
   theme: {
     extend: {
       colors: {
-        ivory: '#F2F4FA',
+        ivory: '#FFFEFA',
+        blush: '#FAF8F2',
+        sand: '#EDE6CF',
+        charcoal: '#1F2328',
+
+        // token lama 'forest' dipakai untuk elemen utama, kini emas cerah
         forest: {
-          DEFAULT: '#1B5D36',
-          light: '#4A6B9A',
-          dark: '#2eb363',
+          DEFAULT: '#F2C841',
+          light: '#F0CF65',
+          dark: '#C29B22',
         },
-        blush: '#D7E6FF',
-        gold: '#2ce372',
-        charcoal: '#273244',
+
+        gold: {
+          DEFAULT: '#F2C841',
+          light: '#F0CF65',
+          dark: '#C29B22',
+          50: '#FBF3D5',
+          100: '#F6E7AE',
+          200: '#EDE6CF',
+        },
+      },
+      backgroundImage: {
+        'gold-gradient': 'linear-gradient(135deg, #F7DC7A 0%, #F2C841 50%, #BF9520 100%)',
       },
       fontFamily: {
         display: ['Fraunces', 'serif'],

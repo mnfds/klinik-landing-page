@@ -43,12 +43,12 @@
         border-radius: 20px;
     }
     body::-webkit-scrollbar-thumb {
-        background: #1B5D36;
+        background: #D4AF37;
         border-radius: 20px;
     }
 
     body::-webkit-scrollbar-thumb:hover {
-        background: #1B5D36;
+        background: #D4AF37;
     }
     </style>
     @vite(['resources/css/app.css', 'resources/js/app.js'])

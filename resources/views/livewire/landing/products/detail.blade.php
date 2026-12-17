@@ -45,7 +45,7 @@
                 </p>
 
                 <p class="mt-6 font-contax text-charcoal/70 leading-relaxed">
-                    {{ $product->description }}
+                    <div class="whitespace-pre-line">{{ $product->description }}</div>
                 </p>
 
                 <div class="mt-4 rounded-xl bg-blush/20 border border-blush/40 px-4 py-3 text-sm font-contax text-charcoal/70">
